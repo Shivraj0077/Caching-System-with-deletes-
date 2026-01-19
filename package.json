@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "sleep": "^6.3.0"
+  },
+  "name": "caching_system",
+  "version": "1.0.0",
+  "description": "",
+  "main": "time-based-cache.js",
+  "scripts": {
+    "start": "node time-based-cache.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
